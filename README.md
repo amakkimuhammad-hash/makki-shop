@@ -1,16 +1,125 @@
-# React + Vite
+# E-Commerce Product Explorer & Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive e-commerce web application built with React that allows users to explore products, search and filter items, manage a shopping cart, and perform basic product management operations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Product Exploration
+- Display products fetched from the DummyJSON API.
+- View product details.
+- Search products.
+- Filter products by category.
+- Sort products by price (ascending and descending).
 
-## React Compiler
+### Shopping Cart
+- Add products to the cart.
+- Increase and decrease product quantities.
+- Remove products from the cart.
+- View total item count and price.
+- Persist cart data using localStorage.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Product Management
+- Add new products.
+- Edit existing products.
+- Delete products.
+- Display operation feedback.
 
-## Expanding the ESLint configuration
+### User Experience
+- Responsive interface.
+- Loading and error states.
+- Empty cart and search states.
+- Navigation between application pages.
+- Checkout summary (demo only; no real payment processing).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Context API
+- Fetch API
+- localStorage
+- DummyJSON REST API
+
+## API
+
+This project uses the [DummyJSON API](https://dummyjson.com/) for product data.
+
+Main endpoints include:
+
+- `GET /products` – Fetch products.
+- `GET /products/:id` – Fetch a single product.
+- `GET /products/categories` – Fetch product categories.
+- `GET /products/search?q=` – Search products.
+- `POST /products/add` – Add a product.
+- `PUT /products/:id` – Update a product.
+- `DELETE /products/:id` – Delete a product.
+
+**Note:** DummyJSON simulates write operations. Added, updated, and deleted products are not permanently stored on its server.
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   bash
+   git clone https://github.com/amakkimuhammad-hash/makki-shop.git
+   
+
+2. Navigate into the project directory:
+
+   bash
+   cd makki-shop
+   
+
+3. Install dependencies:
+
+   bash
+   npm install
+   
+
+4. Start the development server:
+
+   bash
+   npm run dev
+   
+
+5. Open the local URL displayed in your terminal.
+
+## Project Structure
+
+text
+src/
+├── components/
+│   ├── Navbar.jsx
+│   └── Footer.jsx
+├── context/
+│   └── CartContext.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── ProductDetails.jsx
+│   ├── Cart.jsx
+│   ├── ManageProducts.jsx
+│   └── Checkout.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+
+
+## Future Improvements
+
+- Connect to a real backend and database.
+- Add user authentication.
+- Implement real payment integration.
+- Add order history and user accounts.
+
+## Author
+
+**Muhammad A. Makki**
+
+GitHub: [amakkimuhammad-hash](https://github.com/amakkimuhammad-hash)
+
+---
+
+Developed as a practical e-commerce web development project.
